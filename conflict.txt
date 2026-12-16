@@ -1,1 +1,1 @@
-Текст из main
+Текст из conflict branch
